@@ -1,25 +1,25 @@
-# 🪧 SignGuard
+# SignGuard
 
 **Log every sign edit and block banned words, links and IP addresses, even when disguised.**
 
 ![RocketMod](https://img.shields.io/badge/RocketMod-LDM-2563eb?style=for-the-badge) [![Release](https://img.shields.io/github/v/release/NasivaTR/SignGuard?style=for-the-badge&color=16a34a)](https://github.com/NasivaTR/SignGuard/releases/latest) [![License](https://img.shields.io/badge/License-MIT-64748b?style=for-the-badge)](https://github.com/NasivaTR/SignGuard/blob/main/LICENSE)
 
-[**⬇️ Download**](https://github.com/NasivaTR/SignGuard/releases/latest) · [OpenMod version](https://github.com/NasivaTR/SignGuard.OpenMod)
+[**Download**](https://github.com/NasivaTR/SignGuard/releases/latest) · [OpenMod version](https://github.com/NasivaTR/SignGuard.OpenMod)
 
-## ✨ Features
+## Features
 
 - Catches spaced letters, leetspeak, colour tags, zero-width and look-alike characters.
 - `Censor`, `Block` or `Clear`, with whitelist and custom regex rules.
 - JSON audit log, Discord webhook, `/signtp` and `/signedit` for staff.
 - Optional punishment command after repeated violations.
 
-## ⚡ Setup
+## Setup
 
 1. Download the zip from [Releases](https://github.com/NasivaTR/SignGuard/releases/latest).
 2. Copy `SignGuard.dll` to `U3DS/Servers/<Server>/Rocket/Plugins/`.
 3. Restart the server, edit the files in `Plugins/SignGuard/`, then run `/rocket reload SignGuard`.
 
-## 🎮 Commands
+## Commands
 
 | Command | Permission | What it does |
 | --- | --- | --- |
@@ -41,7 +41,7 @@ Permission example:
 <Permission Cooldown="0">signguard.teleport</Permission>
 ```
 
-## ⚙️ Configuration
+## Configuration
 
 `SignGuard.configuration.xml`
 
@@ -111,7 +111,7 @@ Permission example:
 </SignGuardConfiguration>
 ```
 
-## 💬 Translations
+## Translations
 
 `SignGuard.en.translation.xml`
 
@@ -144,11 +144,11 @@ Permission example:
 </Translations>
 ```
 
-## 📌 Good to Know
+## Good to Know
 
 - The latest 50 signs are kept for `/signtp`, also across restarts.
 
-## 🤝 Support & Contact
+## Support & Contact
 
 Discord: `nasiva` · [Report an issue](https://github.com/NasivaTR/SignGuard/issues)
 
