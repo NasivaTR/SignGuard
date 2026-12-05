@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\Models\FilterEnums.cs" Link="Models\FilterEnums.cs" />
+    <Compile Include="..\..\Models\BannedWordEntry.cs" Link="Models\BannedWordEntry.cs" />
+    <Compile Include="..\..\Models\LeetMappingEntry.cs" Link="Models\LeetMappingEntry.cs" />
+    <Compile Include="..\..\Models\FilterResult.cs" Link="Models\FilterResult.cs" />
+    <Compile Include="..\..\Filtering\SignTextNormalizer.cs" Link="Filtering\SignTextNormalizer.cs" />
+    <Compile Include="..\..\Filtering\SignFilterEngine.cs" Link="Filtering\SignFilterEngine.cs" />
+  </ItemGroup>
+
+</Project>
