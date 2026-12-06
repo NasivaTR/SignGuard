@@ -227,10 +227,7 @@ namespace SignGuard
             if (count < threshold)
                 return;
 
-            string cmd = cfg.PunishmentCommand
-                .Replace("{player}", playerName)
-                .Replace("{steamid}", steamId)
-                .Replace("{count}", count.ToString());
+            string cmd = PunishmentCommandBuilder.Build(cfg.PunishmentCommand, playerName, steamId, count);
 
             try
             {

@@ -19,6 +19,7 @@
     <Compile Include="..\..\Models\FilterResult.cs" Link="Models\FilterResult.cs" />
     <Compile Include="..\..\Filtering\SignTextNormalizer.cs" Link="Filtering\SignTextNormalizer.cs" />
     <Compile Include="..\..\Filtering\SignFilterEngine.cs" Link="Filtering\SignFilterEngine.cs" />
+    <Compile Include="..\..\Services\PunishmentCommandBuilder.cs" Link="Services\PunishmentCommandBuilder.cs" />
   </ItemGroup>
 
 </Project>

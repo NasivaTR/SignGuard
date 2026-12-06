@@ -68,7 +68,7 @@ Permission example:
   <EnablePunishment>false</EnablePunishment>
   <!-- Violations before punishment -->
   <PunishmentThreshold>3</PunishmentThreshold>
-  <!-- {player}, {steamid}, {count} -->
+  <!-- {player}, {steamid}, {count}. {player} becomes the Steam ID if the name could change the command; prefer {steamid} -->
   <PunishmentCommand />
   <!-- Reset the counter afterwards -->
   <ResetViolationsOnPunishment>true</ResetViolationsOnPunishment>
